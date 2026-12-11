@@ -1,0 +1,192 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Akai
+Control Surface Model	MPK mini Plus
+Map Version	1.0.0
+
+// =========================================================================
+// GLOBAL (Clavier Maître)
+// =========================================================================
+Scope	Propellerheads	Master Keyboard
+Map	Keyboard		Keyboard
+Map	Pitch Bend		Pitch Bend
+Map	Mod Wheel		Mod Wheel
+
+// =========================================================================
+// GLOBAL (Transport + Changement de Preset sur le synthé actif)
+// =========================================================================
+Scope	Propellerheads	Reason Document
+Map	Rewind		Select Prev Patch for Target Device
+Map	Fast Forward		Select Next Patch for Target Device
+Map	Stop		Stop
+Map	Play		Play
+Map	Record		Record
+
+// =========================================================================
+// COMBINATOR
+// =========================================================================
+Scope	Propellerheads	Combinator
+Map	Knob 1		Rotary 1
+Map	Knob 2		Rotary 2
+Map	Knob 3		Rotary 3
+Map	Knob 4		Rotary 4
+Map	Knob 5		Rotary 5
+Map	Knob 6		Rotary 6
+Map	Knob 7		Rotary 7
+Map	Knob 8		Rotary 8
+
+// =========================================================================
+// MONOTONE (Cutoff, Reso, Env, Drive, Chorus)
+// =========================================================================
+Scope	Propellerhead Software	se.propellerheads.Monotone
+Map	Knob 1		Filter Freq
+Map	Knob 2		Filter Reso
+Map	Knob 3		Amp Attack
+Map	Knob 4		Amp Decay
+Map	Knob 5		Amp Sustain
+Map	Knob 6		Amp Release
+Map	Knob 7		Filter Drive
+Map	Knob 8		Chorus Amount
+
+// =========================================================================
+// PARSEC (Cutoff A, Mod X/Y, Env1, Balance, Reverb)
+// =========================================================================
+Scope	Propellerhead Software	se.propellerheads.Parsec
+Map	Knob 1		A Cutoff Freq
+Map	Knob 2		A Mod1 X
+Map	Knob 3		A Mod1 Y
+Map	Knob 4		B Mod1 X
+Map	Knob 5		Env1 Attack
+Map	Knob 6		Env1 Release
+Map	Knob 7		Balance
+Map	Knob 8		Reverb Level
+
+// =========================================================================
+// MIMIC (Slot 1 : Filter Freq/Reso, ADSR, Start Pos, Pitch)
+// =========================================================================
+Scope	Propellerhead Software	se.propellerheads.Mimic
+Map	Knob 1		Filter Freq 1
+Map	Knob 2		Filter Reso 1
+Map	Knob 3		Amp Attack 1
+Map	Knob 4		Amp Decay 1
+Map	Knob 5		Amp Sustain 1
+Map	Knob 6		Amp Release 1
+Map	Knob 7		Start Pos 1
+Map	Knob 8		Pitch Semi 1
+
+// =========================================================================
+// EUROPA
+// =========================================================================
+Scope	Propellerhead Software	se.propellerheads.Europa
+Map	Knob 1		Filter Freq
+Map	Knob 2		Filter Reso
+Map	Knob 3		Amp Attack
+Map	Knob 4		Amp Decay
+Map	Knob 5		Amp Sustain
+Map	Knob 6		Amp Release
+Map	Knob 7		Osc1 Shape
+Map	Knob 8		Master Volume
+
+// =========================================================================
+// OBJEKT
+// =========================================================================
+Scope	Propellerhead Software	se.propellerheads.Objekt
+Map	Knob 1		Macro 1
+Map	Knob 2		Macro 2
+Map	Knob 3		Modal Decay
+Map	Knob 4		Exciter Mix Level
+Map	Knob 5		Env Attack
+Map	Knob 6		Env Release
+Map	Knob 7		Delay Amount
+Map	Knob 8		Reverb Level
+
+// =========================================================================
+// COMPLEX-1
+// =========================================================================
+Scope	Propellerhead Software	se.propellerheads.Complex
+Map	Knob 1		Filter Freq
+Map	Knob 2		Filter Reso
+Map	Knob 3		Attack
+Map	Knob 4		Decay
+Map	Knob 5		Sustain
+Map	Knob 6		Release
+Map	Knob 7		Comb Freq
+Map	Knob 8		Reverb Level
+
+// =========================================================================
+// FRIKTION
+// =========================================================================
+Scope	Propellerhead Software	se.propellerheads.Friktion
+Map	Knob 1		Bow Pressure
+Map	Knob 2		Bow Position
+Map	Knob 3		Pluck Position
+Map	Knob 4		String Decay
+Map	Knob 5		Hi Damp Frequency
+Map	Knob 6		Articulation Attack
+Map	Knob 7		Articulation Release
+Map	Knob 8		Reverb Level
+
+// =========================================================================
+// THOR
+// =========================================================================
+Scope	Propellerheads	Thor Polysonic Synthesizer
+Map	Knob 1		Filter 1 Freq
+Map	Knob 2		Filter 1 Res
+Map	Knob 3		Amp Env Attack
+Map	Knob 4		Amp Env Decay
+Map	Knob 5		Amp Env Sustain
+Map	Knob 6		Amp Env Release
+Map	Knob 7		Rotary 1
+Map	Knob 8		Rotary 2
+
+// =========================================================================
+// MALSTROM
+// =========================================================================
+Scope	Propellerheads	Malstrom Graintable Synthesizer
+Map	Knob 1		Filter A Freq
+Map	Knob 2		Filter A Resonance
+Map	Knob 3		Oscillator A Attack
+Map	Knob 4		Oscillator A Decay
+Map	Knob 5		Oscillator A Sustain
+Map	Knob 6		Oscillator A Release
+Map	Knob 7		Oscillator A Index
+Map	Knob 8		Shaper Amount
+
+// =========================================================================
+// KONG DRUM DESIGNER
+// =========================================================================
+Scope	Propellerheads	Kong Drum Designer
+Map	Knob 1		Master FX P1
+Map	Knob 2		Master FX P2
+Map	Knob 3		Bus FX P1
+Map	Knob 4		Bus FX P2
+Map	Knob 5		Drum 1 Tone
+Map	Knob 6		Drum 1 Pitch Offset
+Map	Knob 7		Drum 2 Tone
+Map	Knob 8		Drum 2 Pitch Offset
+
+// =========================================================================
+// POLYTONE (Layer A : Cutoff, Reso, Env, Layer Balance, Age)
+// =========================================================================
+Scope	Propellerhead Software	se.propellerheads.Polytone
+Map	Knob 1		Filter Freq A
+Map	Knob 2		Filter Reso A
+Map	Knob 3		Amp Env Attack A
+Map	Knob 4		Amp Env Decay A
+Map	Knob 5		Amp Env Sustain A
+Map	Knob 6		Amp Env Release A
+Map	Knob 7		Layer Balance
+Map	Knob 8		Age
+
+// =========================================================================
+// SUBTRACTOR
+// =========================================================================
+Scope	Propellerheads	Subtractor Analog Synthesizer
+Map	Knob 1		Filter Freq
+Map	Knob 2		Filter Res
+Map	Knob 3		Amp Env Attack
+Map	Knob 4		Amp Env Decay
+Map	Knob 5		Amp Env Sustain
+Map	Knob 6		Amp Env Release
+Map	Knob 7		Osc Mix
+Map	Knob 8		FM Amount

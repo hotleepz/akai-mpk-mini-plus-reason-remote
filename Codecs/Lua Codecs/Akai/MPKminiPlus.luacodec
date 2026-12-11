@@ -1,0 +1,16 @@
+version={1,0,0}
+
+function remote_supported_control_surfaces()
+	local surfaces = {
+		{
+			manufacturer="Akai",
+			model="MPK mini Plus",
+			source="MPKminiPlus.lua",
+			picture="MPKminiPlus.png",
+			in_ports={{description="In Port"}},
+			out_ports={{description="Out Port"}},
+			has_keyboard=true
+		}
+	}
+	return surfaces
+end
