@@ -10,7 +10,7 @@ Because Reason does not include native Remote support for the MPK Mini Plus out 
 
 * **Keyboard, Pitch Bend & Mod Wheel:** Full note and expression support across all instruments.
 * **Drum Pads (Banks A & B):** Automatically triggers Pads 1–16 in **Kong Drum Designer** and Redrum.
-* **Smooth Endless Encoders (Knobs K1–K8):** Properly decoded 7-bit relative (2's complement) MIDI messages on **CC 16–23** — no value jumps when switching presets or devices.
+* **Smooth Endless Encoders (Knobs K1–K8):** Properly decoded 7-bit relative (2's complement) MIDI messages on **CC 16–23**.
 * **Transport & Instant Patch Browsing:**
   * `<<` (**CC 115**) / `>>` (**CC 116**): Previous / Next Patch on the currently selected device.
   * `Stop` (**CC 117**), `Play` (**CC 118**), `Record` (**CC 119**): Global DAW transport control.
